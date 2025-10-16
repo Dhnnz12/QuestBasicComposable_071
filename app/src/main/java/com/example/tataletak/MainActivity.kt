@@ -18,9 +18,13 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContent {
-            MyLayoutTheme {
-                Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-
+            TataLetakTheme {
+                    Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
+                        // Panggil composable layout utama dengan padding dari Scaffold
+                        // Lines 23-26: Pemanggilan Layout Utama
+                        TataletakBoxColumnRow(
+                            modifier = Modifier.padding(paddingValues = innerPadding)
+                        )
                 }
             }
         }
