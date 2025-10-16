@@ -20,8 +20,6 @@ class MainActivity : ComponentActivity() {
         setContent {
             TataLetakTheme {
                     Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                        // Panggil composable layout utama dengan padding dari Scaffold
-                        // Lines 23-26: Pemanggilan Layout Utama
                         TataletakBoxColumnRow(
                             modifier = Modifier.padding(paddingValues = innerPadding)
                         )
