@@ -120,7 +120,7 @@ fun TataletakBoxColumnRow(modifier: Modifier) {
                 Text(text = "Coll_Row1_Komponen2")
                 Text(text = "Coll_Row1_Komponen3")
             }
-           // ... (Bag ian Row kedua seharusnya ada di sini)
+
             Row(
                 modifier = modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.SpaceEvenly
